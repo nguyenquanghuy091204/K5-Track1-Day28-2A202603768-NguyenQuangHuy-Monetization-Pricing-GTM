@@ -101,7 +101,7 @@ flowchart LR
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
 - Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả tiền từ ngân sách nhân sự (so với 18 triệu/tháng lương 2 tư vấn viên ca tối) theo đơn vị Usage: 1 hội thoại tư vấn AI tự xử lý xong, không chuyển người và không hỏi lại trong 24 giờ.
-- Dòng 2 · Mỗi đơn vị có lãi không: Mỗi đơn vị có lãi không: Có lãi: chi phí đủ 4 lớp chia cho 2.100 job hoàn thành là 1.821 đ/hội thoại, bán 5.500 đ/hội thoại (giữa sàn 5.462 đ và trần 6.000 đ) cho biên lãi gộp 66,9% và dư 12,1 điểm % trên ngưỡng sống còn 57,9%.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có lãi: chi phí đủ 4 lớp chia cho 2.100 job hoàn thành là 1.821 đ/hội thoại, bán 5.500 đ/hội thoại (giữa sàn 5.462 đ và trần 6.000 đ) cho biên lãi gộp 66,9% và dư 12,1 điểm % trên ngưỡng sống còn 57,9%.
 - Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp khách qua 1 kênh Partner-led (EduManager, 1.200 trung tâm, biên sau chia 30% còn 52,7%) đúng lúc bị bỏ lỡ tin nhắn 20h–22h30 trên Zalo OA/Fanpage; họ tin nhờ trích bảng giá chuẩn, nút ngắt khẩn cấp, DPA theo NĐ 13/2023/NĐ-CP và báo cáo tháng 4 chỉ số kinh doanh.
 
 | Phần | Ở đâu |
