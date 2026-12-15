@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Quang Huy
+- Mã học viên: 2A202603768
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả tiền từ ngân sách nhân sự (so với 18 triệu/tháng lương 2 tư vấn viên ca tối) theo đơn vị Usage: 1 hội thoại tư vấn AI tự xử lý xong, không chuyển người và không hỏi lại trong 24 giờ.
+- Dòng 2 · Mỗi đơn vị có lãi không: Mỗi đơn vị có lãi không: Có lãi: chi phí đủ 4 lớp chia cho 2.100 job hoàn thành là 1.821 đ/hội thoại, bán 5.500 đ/hội thoại (giữa sàn 5.462 đ và trần 6.000 đ) cho biên lãi gộp 66,9% và dư 12,1 điểm % trên ngưỡng sống còn 57,9%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp khách qua 1 kênh Partner-led (EduManager, 1.200 trung tâm, biên sau chia 30% còn 52,7%) đúng lúc bị bỏ lỡ tin nhắn 20h–22h30 trên Zalo OA/Fanpage; họ tin nhờ trích bảng giá chuẩn, nút ngắt khẩn cấp, DPA theo NĐ 13/2023/NĐ-CP và báo cáo tháng 4 chỉ số kinh doanh.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: bạn cùng lớp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Ngân sách CAC 92,7 triệu gấp 3,7 lần chi phí bán trực tiếp 25 triệu, vậy vì sao không tự bán (Sales-led) mà chọn Partner-led qua EduManager? | Bổ sung rõ "(444,2 USD/tháng, vùng chết)" và "biên 52,7%" ngay dòng Kênh 90 ngày để thấy doanh thu nằm trong vùng chết, đi qua EduManager tránh ứng trước 25 triệu/khách mà vẫn giữ biên trên 50%. |
+| Nếu AI báo sai học phí vào buổi tối thì trung tâm xử lý ngay lúc đó bằng cách nào? | Bổ sung cụm "nút ngắt khẩn cấp, pilot 30 ngày không phạt" ở ô 4 mục Bịa? để rõ cơ chế dừng ngay lập tức thay vì chỉ hậu kiểm QA. |
